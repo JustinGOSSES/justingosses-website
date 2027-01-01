@@ -1,0 +1,205 @@
+---
+title: 'Things AI killed in 2026, including one reason to buy a ping pong table'
+date: 2026-12-31T12:00:00Z
+lastmod: '2026-12-31'
+tags:
+  [
+    'AI',
+    'generative-ai',
+    'llm',
+    'code',
+    'software-development',
+    'indie-hacking',
+    'semantic-versioning',
+    'security',
+    'coordinated-disclosure',
+    'zero-days',
+    'documentation',
+    'copyright',
+    'flow',
+    'moats',
+    'technology',
+    'year-in-review',
+  ]
+draft: false
+summary: 'A year-end look at norms, assumptions, and rituals that generative AI quietly ended in 2026: from programming effort as a moat, coordinated security disclosure, the skill needed to find zero days, reading the docs, being in "the zone", and the bugs stupid enough that you needed a ping pong break to spot them.'
+layout: PostSimple
+bibliography: references-data.bib
+canonicalUrl: https://justingosses.com/blog/things-ai-killed-in-2026-including-need-for-ping-pong-tables/
+---
+
+## More of a list than an essay
+
+I wanted to write a longer blog post since October on the various assumptions baked into the processes,
+policies, and tooling around how we use, write, and share software. So much is changing and while a lot is written
+about what people are doing differently with AI and what is new. Less is written about what has quietly ended or started to end
+because of it. There's a lot of baked in assumptions that are starting to be less true and those assumptions
+drove many of the policies and processes us developers and organizations creating software followed for years.
+As someone who works on engineering platforms and developer processes and policies, I'm very interested in what
+baked in and rarely discusssed assumptions no longer holding true and how thay should drive changes to tooling,
+processes, and requirements.
+
+However, the pace of work and life has been accelerated so much, both by AI and having a one-year old,
+that this will be more of list than an essay. Hoping to get some time to expand it in 2027! Consider this a draft.
+
+## Here are some of the things AI killed in 2026 in the software development space
+
+Some of them might be a little exaggerated to communicate the point. Others are more in the category
+of "the future is unevenly distributed", meaning you might not have seen it yet but it's coming.
+A more conservice take will be between () in section titles.
+
+### Coding bugs that need ping pong tables (in other words, the bugs when you know its a stupid bug you're just not seeing it)
+
+I [posted this on Bluesky](https://bsky.app/profile/justingosses.github.io/post/3n4re4ajdc227) a while back:
+
+> Something AI-assisted coding has nearly entirely done away with that
+> I haven’t seen anyone mention is the feeling of getting stuck on a really dumb bug, knowing it’s a dumb bug,
+> knowing you should go for a walk, but sticking it out until you get it! ..and can finally close your computer.
+
+These class of bugs used to be the reason start-ups and google used to brag about having ping-pong tables and other
+'fun' things in their office circa 2010-2020. The idea was you got stuck on a coding problem, got up,
+played a little ping-ping and then sat down and "plop" you'd see what you were missing before. It was
+kinda true in a way, but also an excuse. Now that entire class of spelling, variable doubly defined,
+extra space, etc. bugs don't happen because AI-coding-assistants excel at finding those bugs that you write and
+don't create them in the first place. I think the people stopped believing in the value of ping-pong
+tables earlier than AI but now the argument doesn't make sense even to a more gulliable person.
+
+> That entire class of bugs is just gone.
+
+### Reading the docs for a specific piece of information
+
+Digging through documentation to find the one parameter name or config flag you need used to be a routine part of programming.
+During that process you'd by default have to read a lot of other text in documentation and code files during
+which you'd pick of a lot of knowledge along the way on how the package or library was designed. The tradeo-offs
+the maintainers were making in their design choices became apparent. You'd pick up how to use the library broadly.
+
+Now you ask the AI-coding-assistant, and the answer comes back with the relevant snippet or even doesn't even show you
+the snipped and just applies the knowledge to your code directly.
+
+> You rarely open the docs just to look up on little thing.
+
+There's a variety of impacts that arise from this shift. One I've seen mentioned many times is there's less
+humans reading the docs that act like a funnel to become future contributors. The one that I worry
+about personally is what understanding of when and how to use a package or API or platform that
+I'm no longer slowly building up. That understanding eventually becomes what some people call wisdom or
+taste.
+
+Now I have to actively think about when I should be reading the docs more than I technically need to when
+solving a specific coding problem or writing code in order to build up that expertise in a new area.
+That sort of mindfulness is more necessary than it was in the past as there's a number of ways developers
+used to incidentally build up expertise that are now not happening due to new tooling and workflows.
+As they were incidental, we rarely if ever thought about them and most people aren't activelly trying to replace them today.
+They're trying to use the new tools effectively, which is a different question.
+
+### Indie hacking (or at least some forms of it?) are less economically viable
+
+In "[The end of an era](https://www.coryzue.com/writing/the-end-of-an-era/)"
+Cory Zue writes about how the landscape for indie hacking has changed dramatically and as result the
+economics that enabled him to build small, profitable indie projects are no longer as favorable.
+
+> Now anyone can build that same product in a weekend with AI, so the economic niche he used
+> to fill isn't as valuable.
+
+The counter point of this is there are now more people who can build more things of economic value,
+so while one niche is killed off, maybe others open? The exact math on that assumption will continue
+to change over time as AI capabilities and adoption evolve.
+
+### The open source science plateau might be over?
+
+![Bar chart of new pull requests per quarter from 2018 to 2026, with WTI crude oil prices overlaid and AI model release milestones marked. PRs fall to a low plateau of about 1 to 6 per quarter from 2021 to 2025, then rise sharply to 16 in late 2026.](/static/images/blog/things-ai-killed-in-2026/open-source-science-plateau.webp)
+
+The chart above shows the rate of new submssions to https://github.com/softwareunderground/awesome-open-geoscience .
+We can see that after a several year plateau of lower activity, there is a sharp increase in submissions in late 2026,
+likely reflecting the impact of AI, specifically the improvements most associated with Anthropic's Opus models in 2026.
+
+I've previously thought the plateau in open source contributions was due to a saturation as most of the scientists who would reasonably
+learn to code had been exposed to the drives at that point.
+Open source, GitHub, python libraries, and Jupyter notebooks had made it easier for coding skills to
+acquired and put to use, resulting in a large jump in geoscience related open source on GitHub between 2014 and 2020.
+I saw the same pattern in analysis of pypi packages submssions that mention geology from 2014 to 2020, but I can't find
+the old Twitter thread where I did that analysis.
+
+I will be curious to see how much if the current spikes continues upwards and how long it lasts. At least looking at the
+submissions to https://github.com/softwareunderground/awesome-open-geoscience there is more of trends towards
+geologists creating their first open source packages and less towards increasing contributions from those who were already active.
+I suspect AI tooling has lowered the bar and brought more individuals into open source who might not have contributed otherwise.
+
+### Being in "the zone" (for now?)
+
+In
+[Ode to "the zone", the bitter lesson, and the renaissance of the computational engineer](https://www.linkedin.com/pulse/ode-zone-bitter-lesson-renaissance-computational-engineer-mosser-00tde)
+[Lucas Mosser](https://www.linkedin.com/in/lukas-mosser) makes several observatoions about AI in 2026,
+but worth noting especially is the observation that long, unbroken stretches of deep focus spent
+writing code by hand is gone and with it periods of being "in the zone" or "in flow state".
+
+Agentic workflows cut into those times and break them into bursts of prompting, waiting, and reviewing,
+which leaves much less room for classic manual coding flow state.
+Additionally, the act of waiting for an AI coding-assistant to respond means developers are more
+likely to be switching between projects while they wait and have less flow and more context switching.
+
+Personally, I regularly find myself touching five to twelve repositories in a given day and I will
+be working on between two and five different projects at the same time, switching between them as I await
+a response. The context switching is on a different level from when I was writting code by hand and times of "being in the zone" are certainly reduced if not entirely killed.
+
+While others have suggested we'll get back to flow state as models get faster and tooling changes, there's no guarantee that the nature of
+agentic workflows will naturally allow for the same kind of deep, uninterrupted focus that classic flow state requires.
+
+I've started to wonder if there's actions I can actively decide to take while waiting for an AI response
+that keep my head in a single project?
+Are there documention on some tooling I'm using that is new to me that I should be reading to build expertise even
+though it may not move the immediate problem forward? Should I be altering the tooling user interface itself to
+do more coding review while waiting for the AI response than is baked into the existing tools?
+
+What am I missing in the current agentic driven workflow that I choose to actively
+supplement during that waiting period between responses to keep myself in the zone?
+
+There's a natural tendancy to point AI at the most obvious part of the problem, at the coal face, and wait for it to produce results.
+What's the math and evaluation methodology I should use to drive my own behaviours of using the tools that go beyond that most obvious chipping away at the coal face.
+What knowledge am I not building up with these new workflows that I used to build up incidentally before? With evaluations of models, harnesses, agents, and skills constructed
+to measure production of effective and verifiable code, how do I ensure the tooling is also contributing to improving me?
+
+### Programming time and effort as a moat (at least some forms of it?)
+
+See [End of an era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) for some discussion of
+how easily gaming software can produced with AI. While the blog post is largel about building emulators, one
+of the underlying points is how programming time and effort that used to a moat of sorts is in some cases simply no longer.
+
+### The idea that zero days take high skill and effort to find
+
+Finding zero-day vulnerabilities used to require either nation-state resources or rare hacking expertise.
+The term script kiddies being a derisive label for those who were only able to reuse what others had found and made available
+as prepackaged scripts to run. Today, with a frontier model and the right tooling harness, even those without
+deep expertise can discover vulnerabilities that previously required significant skill and effort.
+
+> AI has killed the idea that zero days require skill and/or great effort to find.
+
+The impact of that is many vulnerabilities are now found more or less at the same time by many actors, reflecting
+when they get the latest class of models and tools.
+This is impacting many parts of the traditional vulnerability reporting model, including coordinated disclosure.
+
+### Coordinated disclosure for vulnerabilities (Maybe not killed but shortened and less followed?)
+
+Coordinated disclosure is the practice where someone who finds a security vulnerability reports it privately to the software's maintainers first.
+The details are kept secret for an agreed period, sometimes 90 days, so a fix can be released before the vulnerability is made public.
+
+An assumption baked into coordinated disclosure is that discovery of a vulnerability is a hard thing to do
+in many cases and likely only one person found it if it is especially serious. This difficulty underpins the rationale for waiting to make
+a vulnerability public. It was safe to give maintainers time to fix it and then everyone could patch at once.
+
+> However, in a world where everyone, or many people at least, has tools that can quickly discover vulnerabilities more or less
+> at the same time and when they discover them is often related to latest model and tooling releases,
+> the assumption that only one person knows about a serious flaw starts to no longer holds.
+
+This has become apparent as more actors breach the traditional coordinate disclosure model, in some cases reporting logic of
+"we were seeing it exploited in the wild or saw a blog post separately talking about it" so went ahead and shipped a fix independently."
+
+Some organizations have shortened coordinated disclosure timelines already:
+
+- Anthropic, [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines), cuts its disclosure window from 90 to 30 days for high and critical severity issues.
+- TechTarget, [Google, Anthropic slash disclosure timelines amid AI rush](https://www.techtarget.com/news/google-anthropic-slash-disclosure-timelines-amid-ai-rush/874950/), covers Google Project Zero also shortening its 90-day window.
+
+Others argue the underlying model is breaking down:
+
+- JFrog, [The New Rules of Patching: When a Fix Becomes a Blueprint for Attackers](https://jfrog.com/blog/the-new-rules-of-patching/), argues that a published patch now gives attackers a roadmap within hours.
+- Cloud Security Alliance, [AI-Accelerated Vulnerability Discovery and the Patch Debt Crisis](https://labs.cloudsecurityalliance.org/research/ai-accelerated-vuln-discovery-systemic-patch-debt-v1-0-csa-s/).
+- OpenSSF, [What's in the SOSS? Podcast #75 with Vincent Danen](https://openssf.org/podcast/2026/10/06/whats-in-the-soss-podcast-75-s3e27-from-upstream-to-downstream-managing-open-source-risk-in-a-changing-regulatory-era-with-vincent-danen/), where Vincent Danen, Red Hat's VP of Product Security, says "I think people are giving up on the notion of coordinated vulnerability disclosure" and "AI doesn't coordinate disclosure. People have to do that."
