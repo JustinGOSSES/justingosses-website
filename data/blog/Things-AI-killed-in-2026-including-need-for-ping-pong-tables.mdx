@@ -91,7 +91,7 @@ used to incidentally build up expertise that are now not happening due to new to
 As they were incidental, we rarely if ever thought about them and most people aren't activelly trying to replace them today.
 They're trying to use the new tools effectively, which is a different question.
 
-### Indie hacking (or at least some forms of it?)
+### Indie hacking (or at least some forms of it?) are less economically viable
 
 In "[The end of an era](https://www.coryzue.com/writing/the-end-of-an-era/)"
 Cory Zue writes about how the landscape for indie hacking has changed dramatically and as result the
@@ -177,7 +177,7 @@ The impact of that is many vulnerabilities are now found more or less at the sam
 when they get the latest class of models and tools.
 This is impacting many parts of the traditional vulnerability reporting model, including coordinated disclosure.
 
-### Coordinated disclosure for vulnerabilities (Some percent of it?)
+### Coordinated disclosure for vulnerabilities (Maybe not killed but shortened and less followed?)
 
 Coordinated disclosure is the practice where someone who finds a security vulnerability reports it privately to the software's maintainers first.
 The details are kept secret for an agreed period, sometimes 90 days, so a fix can be released before the vulnerability is made public.
@@ -193,28 +193,13 @@ a vulnerability public. It was safe to give maintainers time to fix it and then 
 This has become apparent as more actors breach the traditional coordinate disclosure model, in some cases reporting logic of
 "we were seeing it exploited in the wild or saw a blog post separately talking about it" so went ahead and shipped a fix independently."
 
-Others have been writing about this too:
+Some organizations have shortened coordinated disclosure timelines already:
 
 - Anthropic, [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines), cuts its disclosure window from 90 to 30 days for high and critical severity issues.
 - TechTarget, [Google, Anthropic slash disclosure timelines amid AI rush](https://www.techtarget.com/news/google-anthropic-slash-disclosure-timelines-amid-ai-rush/874950/), covers Google Project Zero also shortening its 90-day window.
-- Intruder, [Responsible disclosure is broken](https://www.intruder.io/research/responsible-disclosure-is-broken), describes an LLM turning a patch into a working exploit in under an hour while the vendor took 45 days to respond.
+
+Others argue the underlying model is breaking down:
+
 - JFrog, [The New Rules of Patching: When a Fix Becomes a Blueprint for Attackers](https://jfrog.com/blog/the-new-rules-of-patching/), argues that a published patch now gives attackers a roadmap within hours.
 - Cloud Security Alliance, [AI-Accelerated Vulnerability Discovery and the Patch Debt Crisis](https://labs.cloudsecurityalliance.org/research/ai-accelerated-vuln-discovery-systemic-patch-debt-v1-0-csa-s/).
-- SC Media, [AI will redefine vulnerability management and remediation in 2027](https://www.scworld.com/feature/ai-will-redefine-vulnerability-management-and-remediation-in-2027).
-
-### Using a single quarantine period before consumption of new open source dependencies? (eventually?)
-
-A common defense against malicious attacks in software supply chain was to wait a fixed number of days before installing a newly released package,
-on the idea that bulk of malicious or releases are discovered within X number of days.
-This practice is often called quarantine.
-
-Today, however, the number of version bumps related to security issues has increased significantly as the numbers
-of vulnerabilities found has exploded. Sometimes those version bumps to a package don't have an associated CVE or public advisory.
-Not all open source maintainers are familiar with those.
-
-At some point, the math might change and automated single value quarantine periods are
-more risky than adaptive or context-aware quarantine strategies that take into account the nature of the update and the current threat landscape.
-Building that system will require understanding the nature of each update, the current threat landscape, and potentially leveraging AI to
-dynamically adjust quarantine periods based on risk assessment.
-
-If that seems too hard to do, maybe quarantine dies as its safer to just apply updates immediately and rely on other defenses than quarantine?
+- OpenSSF, [What's in the SOSS? Podcast #75 with Vincent Danen](https://openssf.org/podcast/2026/10/06/whats-in-the-soss-podcast-75-s3e27-from-upstream-to-downstream-managing-open-source-risk-in-a-changing-regulatory-era-with-vincent-danen/), where Vincent Danen, Red Hat's VP of Product Security, says "I think people are giving up on the notion of coordinated vulnerability disclosure" and "AI doesn't coordinate disclosure. People have to do that."
